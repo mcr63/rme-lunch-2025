@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261120-rme-lunch@linq
-DTSTAMP:20261120T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Cheese Pizza Dippers| Pepperoni Pizza Dippers| Chicken Sandwich Gol
- d Creek| Spicy Chicken Sandwich Gold Creek| Uncrustables Strawberry
-DESCRIPTION:Side: Muffin Choc Chip WG IW\nVegetable: Marinara Sauce\, Baked
-  Beans\, Bagged Baby Carrots\, Side Salad\nFruit: Apples Sliced Bags\, Pea
- ches Sliced\, Oranges\, Strawberry Applesauce\nMilk: 1% White Milk\, Fat F
- ree Chocolate Milk\nCondiments: Ranch Cups\, Pickle Dill Chips\, Mayo\, Mu
- stard Packet\, Ketchup Packet\nDessert: Pumpkin Chocolate Chip Cookie\nOth
- er: GF Pizza Pocket
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261123-rme-lunch@linq
 DTSTAMP:20261123T000000Z
 DTSTART;VALUE=DATE:20261123
