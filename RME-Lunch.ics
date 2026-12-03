@@ -40,11 +40,11 @@ DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Chicken Nuggets| Chicken Corn Dog| Uncrustable Raspberry
-DESCRIPTION:Side: String Cheese\nVegetable: Potato Twister Fries\, Fresh Ve
- ggie Bag (Cuc/Tom/Car)\nFruit: Grapes\, Pineapple Tidbits\nMilk: 1% White 
- Milk\, Fat Free Chocolate Milk\nCondiments: Fry Sauce\, Ketchup Packet\, R
- anch Cups\, Mustard Packet\, Honey Mustard\, Sauce BBQ Cup\nOther: Chicken
-  Nuggets GF
+DESCRIPTION:Side: String Cheese\, Muffin Blueberry WG IW\nVegetable: Potato
+  Twister Fries\, Bagged Baby Carrots\nFruit: Grapes\, Strawberry Dessert\,
+  Oranges\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Fry S
+ auce\, Ketchup Packet\, Ranch Cups\, Mustard Packet\, Honey Mustard\, Sauc
+ e BBQ Cup\nOther: Chicken Nuggets GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -226,6 +226,20 @@ DESCRIPTION:Side: Harvest Cheddar Sunchips\, String Cheese\nVegetable: Corn
  \, Side Salad\nFruit: Fresh Fruit Assortment\nMilk: 1% White Milk\, Fat Fr
  ee Chocolate Milk\nCondiments: Ranch Cups\, Sauce BBQ Cup\nDessert: Double
   Fudge Cookie\nFruit Juice: Froot Jooce Cup Variety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-rme-lunch@linq
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Beef Country Fried Steak| Ham and Cheese Melt| Uncrustables Strawbe
+ rry
+DESCRIPTION:Side: Country Gravy Mix\, Homemade Roll\, String Cheese\nVegeta
+ ble: Mashed Potatoes\, Fresh Veggie Bag (Cuc/Tom/Car)\, Green Beans\nFruit
+ : Fresh Fruit Assortment\nMilk: Fat Free Chocolate Milk\, 1% White Milk\nC
+ ondiments: Ranch Cups\, Jelly Packets\nFruit Juice: Blue Raspberry Applesa
+ uce
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
