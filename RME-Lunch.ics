@@ -52,7 +52,8 @@ UID:20261203-rme-lunch@linq
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Taco Soup| Deli Sandwich (Ham & Turkey)| Uncrustable Raspberry
+SUMMARY:Taco Soup| Deli Sandwich (Ham & Turkey)| Uncrustable Raspberry| Pea
+ ch Yogurt Parfait
 DESCRIPTION:Side: Doritos Cool Ranch Chips\, Baked Scoops Chips\, String Ch
  eese\nVegetable: Green Beans\, Bagged Baby Carrots\nFruit: Apples Sliced B
  ags\, Mandarin Oranges\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCon
@@ -159,10 +160,11 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Nachos (Chips & Cheese)| Chicken Sandwich Gold Creek| Spicy Chicken
-  Sandwich Gold Creek| Grape Uncrustables
-DESCRIPTION:Side: Taco Meat\, Cherry Yogurt\nVegetable: Refried Beans\, Cor
- n\nFruit: Fresh Fruit Assortment\, Strawberry Applesauce\nMilk: 1% White M
- ilk\, Fat Free Chocolate Milk\nCondiments: Sour Cream Packets\, Salsa Mild
+  Sandwich Gold Creek| Uncrustable Raspberry
+DESCRIPTION:Side: Taco Meat\, Yogurt Straw/Banana\nVegetable: Refried Beans
+ \, Corn\nFruit: Strawberry Applesauce\, Oranges\nMilk: 1% White Milk\, Fat
+  Free Chocolate Milk\nCondiments: Sour Cream Packets\, Salsa Mild\, Lettuc
+ e\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, Mustard Packet\, Mayo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -170,11 +172,12 @@ UID:20261216-rme-lunch@linq
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Mozzarella Breadsticks| Mini Corndogs| Grape Uncrustables
+SUMMARY:Mozzarella Breadsticks| Mini Corndogs| Uncrustable Raspberry
 DESCRIPTION:Side: String Cheese\nVegetable: Potato Wedges\, Marinara Sauce\
- , Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: 1% White
-  Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Fry Sauce\, Ketc
- hup Packet\nDessert: Chocolate Chip Cookies
+ , Fresh Veggie Bag (Cuc/Tom/Car)\nFruit: Apples Sliced Bags\, Peaches Slic
+ ed\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\
+ , Fry Sauce\, Ketchup Packet\, Mustard Packet\nDessert: Chocolate Chip Coo
+ kies\nOther: GF Pizza Pocket\, Cookie Choc Chip GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -182,12 +185,13 @@ UID:20261217-rme-lunch@linq
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Chicken Noodle Soup (Elementary)| Hamburger on a Bun| Grape Uncrust
- ables
+SUMMARY:Chicken Noodle Soup (Elementary)| Hamburger on a Bun| Uncrustable R
+ aspberry
 DESCRIPTION:Side: Garlic Breadstick\nVegetable: Green Beans\, Bagged Baby C
- arrots\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: 1% White Milk\
- , Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\, Hamburger Co
- ndiments\, Ranch Cups
+ arrots\nFruit: Pineapple Tidbits\, Apples Sliced Bags\nMilk: 1% White Milk
+ \, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\, Ranch Cups\
+ , Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, Mustard Packet
+ \, Mayo\nOther: Bun Hamburger GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -240,6 +244,19 @@ DESCRIPTION:Side: Country Gravy Mix\, Homemade Roll\, String Cheese\nVegeta
  : Fresh Fruit Assortment\nMilk: Fat Free Chocolate Milk\, 1% White Milk\nC
  ondiments: Ranch Cups\, Jelly Packets\nFruit Juice: Blue Raspberry Applesa
  uce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-rme-lunch@linq
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Cheese Pizza Dippers| Pepperoni Pizza Dippers| Chicken Sandwich Gol
+ d Creek| Spicy Chicken Sandwich Gold Creek| Uncrustables Strawberry
+DESCRIPTION:Side: Muffin Strawberry WG IW\nVegetable: Marinara Sauce\, Bake
+ d Beans\, Fresh Veggie Bag (Cuc/Tom/Car)\nFruit: Fresh Fruit Assortment\, 
+ Canned Fruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: C
+ hicken Sandwich Condiments\, Ranch Cups
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
