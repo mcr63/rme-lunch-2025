@@ -68,12 +68,13 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Big Daddy's Cheese Pizza| Big Daddy's Pepperoni Pizza| Chicken Snac
- k Wrap| Uncrustable Raspberry
+ k Wrap| Grape Uncrustables| Deli Sandwich (Ham & Turkey)| Yogurt Parfait
 DESCRIPTION:Side: String Cheese\, Bug Bites Grahams Crackers\nVegetable: Ba
- gged Baby Carrots\, Baked Beans\nFruit: Apple Crunchables\, Pears Sliced\n
- Milk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Sa
- uce BBQ Cup\, Lettuce\, Shredded\, Sour Cream Packets\nOther: GF Pizza Poc
- ket
+ gged Baby Carrots\, Baked Beans\, Side Salad\nFruit: Apple Crunchables\, P
+ ears Sliced\, Mandarin Oranges\, Apples Sliced Bags\nMilk: 1% White Milk\,
+  Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Sauce BBQ Cup\, Lettuce
+ \, Shredded\, Sour Cream Packets\, Shredded Cheddar Cheese\nOther: GF Pizz
+ a Pocket
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -199,12 +200,12 @@ UID:20261218-rme-lunch@linq
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Deli Sandwich (Ham & Turkey)| Grape Uncrustables| Turkey Ham & Chee
- se Anytimers
-DESCRIPTION:Side: String Cheese\, Chex Mix Simply Cheddar\nVegetable: Fresh
-  Vegetable Bags  (cel/tom/car)\, Bagged Baby Carrots\nFruit: Fresh Fruit A
- ssortment\, Apple Crunchables\nMilk: 1% White Milk\, Fat Free Chocolate Mi
- lk
+SUMMARY:Deli Sandwich (Ham & Turkey)| Uncrustables Strawberry| Uncrustable 
+ Raspberry| GF Deli Sandwich (Ham & Turkey)
+DESCRIPTION:Side: String Cheese\, Chex Mix Simply Cheddar\nVegetable: Bagge
+ d Baby Carrots\nFruit: Apple Crunchables\nMilk: 1% White Milk\, Fat Free C
+ hocolate Milk\nCondiments: Mayo\, Mustard Packet\nFruit Juice: Froot Jooce
+  Cups Strawberry
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -215,9 +216,9 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Chicken Tenders Gold Creek| Chicken Corn Dog| Uncrustables Strawber
  ry
 DESCRIPTION:Side: String Cheese\nVegetable: Potato\, Tater Tot Ore Ida\, Si
- de Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: 1% White Mil
- k\, Fat Free Chocolate Milk\nCondiments: Sauce BBQ Cup\, Ranch Cups\, Hone
- y Mustard
+ de Salad\nFruit: Banana\, Peaches Sliced\nMilk: 1% White Milk\, Fat Free C
+ hocolate Milk\nCondiments: Sauce BBQ Cup\, Ranch Cups\, Honey Mustard\, Fr
+ y Sauce\nOther: Chicken Nuggets GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -257,6 +258,18 @@ DESCRIPTION:Side: Muffin Strawberry WG IW\nVegetable: Marinara Sauce\, Bake
  d Beans\, Fresh Veggie Bag (Cuc/Tom/Car)\nFruit: Fresh Fruit Assortment\, 
  Canned Fruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: C
  hicken Sandwich Condiments\, Ranch Cups
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-rme-lunch@linq
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Sweet & Sour Chicken Recipe| Hamburger on a Bun| Grape Uncrustables
+DESCRIPTION:Side: Rice\, Cherry Yogurt\, Chocolate Scooby Grahams\nVegetabl
+ e: Side Salad\, Steamed Broccoli\nFruit: Fresh Fruit Assortment\, Canned F
+ ruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Ch
+ eddar Slice\, Hamburger Condiments\, Ranch Cups
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
