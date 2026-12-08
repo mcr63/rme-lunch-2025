@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261130-rme-lunch@linq
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Teriyaki Chicken Recipe| Hamburger on a Bun| Uncrustable Raspberry|
-  Grape Uncrustables
-DESCRIPTION:Side: Rice\, Pot Stickers\nVegetable: Steamed Broccoli\, Side S
- alad\nFruit: Banana\, Peaches Sliced\nMilk: 1% White Milk\, Fat Free Choco
- late Milk\nCondiments: Teriyaki Sauce Minh\, Pickle Dill Chips\, Lettuce\,
-  Shredded\, Mayo\, Ketchup Packet\, Mustard Packet\, Cheese Cheddar Slice\
- nDessert: Chocolate Creamie\, Banana Creamie\nOther: Bun Hamburger GF
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261201-rme-lunch@linq
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -84,10 +70,10 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:French Toast Sticks| Hamburger on a Bun| Uncrustables Strawberry
 DESCRIPTION:Side: Egg Omelet w/ Cheese\, String Cheese\nVegetable: Potato S
- miles\, Bagged Baby Carrots\nFruit: Cinnamon Applesauce\, Banana\nMilk: 1%
-  White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese American Sliced\
- , Fry Sauce\, Ketchup Packet\, Syrup\, Mustard Packet\, Lettuce\, Shredded
- \, Pickle Dill Chips\nOther: Bun Hamburger GF
+ miles\, Bagged Baby Carrots\nFruit: Cinnamon Applesauce\, Banana\, Pears S
+ liced\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese A
+ merican Sliced\, Fry Sauce\, Ketchup Packet\, Syrup\, Mustard Packet\, Let
+ tuce\, Shredded\, Pickle Dill Chips\, Ranch Cups\nOther: Bun Hamburger GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -270,6 +256,18 @@ DESCRIPTION:Side: Rice\, Cherry Yogurt\, Chocolate Scooby Grahams\nVegetabl
  e: Side Salad\, Steamed Broccoli\nFruit: Fresh Fruit Assortment\, Canned F
  ruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Ch
  eddar Slice\, Hamburger Condiments\, Ranch Cups
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-rme-lunch@linq
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Sloppy Joe on a Bun| Mini Corndogs| Grape Uncrustables
+DESCRIPTION:Side: Muffin Choc Chip WG IW\nVegetable: Corn\, Bagged Baby Car
+ rots\nFruit: Fresh Fruit Assortment\, Applesauce Mango peach\nMilk: 1% Whi
+ te Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Ketchup Packet
+ \, Mustard Packet
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
