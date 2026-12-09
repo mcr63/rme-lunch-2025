@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261201-rme-lunch@linq
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Macaroni & Cheese  (non-WG)| Chicken Sandwich Gold Creek| Spicy Chi
- cken Sandwich Gold Creek| GF Macaroni & Cheese| Uncrustable Raspberry
-DESCRIPTION:Side: Garlic Breadstick\, Muffin Blueberry WG IW\, Cherry Yogur
- t\, Muffin Choc Chip WG IW\nVegetable: Corn\, Fresh Veggie Bag (Cuc/Tom/Ca
- r)\, Side Salad\, Bagged Baby Carrots\nFruit: Strawberry Dessert\, Oranges
- \nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, 
- Lettuce\, Shredded\, Pickle Dill Chips\, Mayo\, Mustard Packet\, Ketchup P
- acket
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261202-rme-lunch@linq
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
@@ -83,10 +68,11 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Beef Soft Tacos| Hot Dog on a Bun| Uncrustables Strawberry
 DESCRIPTION:Side: Goldfish Crackers\, String Cheese\nVegetable: Refried Bea
- ns\, Side Salad\nFruit: Oranges\nMilk: 1% White Milk\, Fat Free Chocolate 
- Milk\nCondiments: Shredded Cheddar Cheese\, Salsa Mild\, Sour Cream Packet
- s\, Ketchup Packet\, Mustard Packet\, Mayo\, Sauce Taco IW Packets\, Lettu
- ce\, Shredded\nFruit Juice: Froot Jooce Cups Mango\nOther: Bun Hot Dog GF
+ ns\, Side Salad\nFruit: Oranges\, Banana\, Cinnamon Applesauce\nMilk: 1% W
+ hite Milk\, Fat Free Chocolate Milk\nCondiments: Shredded Cheddar Cheese\,
+  Salsa Mild\, Sour Cream Packets\, Ketchup Packet\, Mustard Packet\, Mayo\
+ , Sauce Taco IW Packets\, Lettuce\, Shredded\nFruit Juice: Froot Jooce Cup
+ s Strawberry\, Froot Jooce Cups Mango\nOther: Bun Hot Dog GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -214,9 +200,11 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Rib Sandwich| Chicken Snack Wrap| Uncrustables Strawberry
 DESCRIPTION:Side: Harvest Cheddar Sunchips\, String Cheese\nVegetable: Corn
- \, Side Salad\nFruit: Fresh Fruit Assortment\nMilk: 1% White Milk\, Fat Fr
- ee Chocolate Milk\nCondiments: Ranch Cups\, Sauce BBQ Cup\nDessert: Double
-  Fudge Cookie\nFruit Juice: Froot Jooce Cup Variety
+ \, Side Salad\nFruit: Clementines\nMilk: 1% White Milk\, Fat Free Chocolat
+ e Milk\nCondiments: Ranch Cups\, Sauce BBQ Cup\, Lettuce\, Shredded\, Shre
+ dded Cheddar Cheese\, Sauce Taco IW Packets\, Sour Cream Packets\nDessert:
+  Double Fudge Cookie\nFruit Juice: Froot Jooce Cups Watermelon\nOther: Chi
+ cken Nuggets GF\, Cookie Choc Chip GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -228,9 +216,9 @@ SUMMARY:Beef Country Fried Steak| Ham and Cheese Melt| Uncrustables Strawbe
  rry
 DESCRIPTION:Side: Country Gravy Mix\, Homemade Roll\, String Cheese\nVegeta
  ble: Mashed Potatoes\, Fresh Veggie Bag (Cuc/Tom/Car)\, Green Beans\nFruit
- : Fresh Fruit Assortment\nMilk: Fat Free Chocolate Milk\, 1% White Milk\nC
- ondiments: Ranch Cups\, Jelly Packets\nFruit Juice: Blue Raspberry Applesa
- uce
+ : Apples Sliced Bags\, Peaches Sliced\nMilk: 1% White Milk\, Fat Free Choc
+ olate Milk\nCondiments: Ranch Cups\, Jelly Packets\, Fry Sauce\, Mayo\, Mu
+ stard Packet\, Ketchup Packet\nOther: GF Ham & Cheese Sandwich
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -268,6 +256,19 @@ DESCRIPTION:Side: Muffin Choc Chip WG IW\nVegetable: Corn\, Bagged Baby Car
  rots\nFruit: Fresh Fruit Assortment\, Applesauce Mango peach\nMilk: 1% Whi
  te Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Ketchup Packet
  \, Mustard Packet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-rme-lunch@linq
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Spaghetti Meat Sauce| Chicken Sandwich Gold Creek| Spicy Chicken Sa
+ ndwich Gold Creek| Grape Uncrustables
+DESCRIPTION:Side: Penne Pasta\, String Cheese\, Garlic Breadstick\nVegetabl
+ e: Steamed Peas\, Vegetable Bag (Broc/Cuc/Cel)\nFruit: Fresh Fruit Assortm
+ ent\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Chicken Sa
+ ndwich Condiments\, Ranch Cups\nFruit Juice: Berry Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
