@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261203-rme-lunch@linq
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Taco Soup| Deli Sandwich (Ham & Turkey)| Uncrustable Raspberry| Pea
- ch Yogurt Parfait
-DESCRIPTION:Side: Doritos Cool Ranch Chips\, Baked Scoops Chips\, String Ch
- eese\nVegetable: Green Beans\, Bagged Baby Carrots\nFruit: Apples Sliced B
- ags\, Mandarin Oranges\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCon
- diments: Sour Cream Packets\, Shredded Cheddar Cheese\, Lettuce\, Shredded
- \, Pickle Dill Chips\, Mayo\, Mustard Packet\, Ranch Cups\, Sauce Taco IW 
- Packets
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261204-rme-lunch@linq
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
@@ -83,11 +68,12 @@ DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Alpine Chicken Bowl (Elementary)| Ham and Cheese Melt| Uncrustables
-  Strawberry
+  Strawberry| Uncrustable Raspberry
 DESCRIPTION:Side: Homemade Roll\, String Cheese\nVegetable: Corn\, Fresh Ve
- getable Bags  (cel/tom/car)\nFruit: Apples Sliced Bags\nMilk: 1% White Mil
- k\, Fat Free Chocolate Milk\nCondiments: Jelly Packets\, Fry Sauce\, Ranch
-  Cups\nFruit Juice: Juice Fruit Punch IW\nOther: GF Ham & Cheese Sandwich
+ getable Bags  (cel/tom/car)\, Side Salad\nFruit: Apples Sliced Bags\, Pine
+ apple Tidbits\, Diced Peaches\nMilk: 1% White Milk\, Fat Free Chocolate Mi
+ lk\nCondiments: Jelly Packets\, Fry Sauce\, Ranch Cups\, Shredded Cheddar 
+ Cheese\nFruit Juice: Juice Fruit Punch IW\nOther: GF Ham & Cheese Sandwich
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -272,6 +258,18 @@ DESCRIPTION:Side: LS GF Chicken Gravy Mix\, Homemade Roll\, String Cheese\n
  l)\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: 1% White Milk\, Fa
  t Free Chocolate Milk\, Strawberry Milk Fat Free\nCondiments: Jelly Packet
  s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-rme-lunch@linq
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Mini Calzones| Hot Dog on a Bun| Grape Uncrustables
+DESCRIPTION:Side: String Cheese\, Munch Mix\nVegetable: Marinara Sauce\, Ba
+ ked Beans\, Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk
+ : 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Mustard Packet\, Ke
+ tchup Packet
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
