@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261204-rme-lunch@linq
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Big Daddy's Cheese Pizza| Big Daddy's Pepperoni Pizza| Chicken Snac
- k Wrap| Grape Uncrustables| Deli Sandwich (Ham & Turkey)| Yogurt Parfait
-DESCRIPTION:Side: String Cheese\, Bug Bites Grahams Crackers\nVegetable: Ba
- gged Baby Carrots\, Baked Beans\, Side Salad\nFruit: Apple Crunchables\, P
- ears Sliced\, Mandarin Oranges\, Apples Sliced Bags\nMilk: 1% White Milk\,
-  Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Sauce BBQ Cup\, Lettuce
- \, Shredded\, Sour Cream Packets\, Shredded Cheddar Cheese\nOther: GF Pizz
- a Pocket
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261207-rme-lunch@linq
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261207
@@ -83,10 +68,12 @@ DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Cheese Pizza Dippers| Pepperoni Pizza Dippers| Mini Corndogs| Uncru
  stables Strawberry
-DESCRIPTION:Side: Raspberry Yogurt\nVegetable: Steamed Peas\, Marinara Sauc
- e\, Bagged Baby Carrots\nFruit: Mandarin Oranges\, Plum\nMilk: 1% White Mi
- lk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Ketchup Packet\, Mu
- stard Packet\, Fry Sauce\nDessert: Scooby Snacks\nOther: GF Pizza Pocket
+DESCRIPTION:Side: Raspberry Yogurt\, Cherry Yogurt\nVegetable: Steamed Peas
+ \, Marinara Sauce\, Bagged Baby Carrots\, Side Salad\, Fresh Veggie Bag (C
+ uc/Tom/Car)\nFruit: Mandarin Oranges\, Grapes\, Apples Sliced Bags\nMilk: 
+ 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Ketchup 
+ Packet\, Mustard Packet\, Fry Sauce\nDessert: Scooby Snacks\nOther: GF Piz
+ za Pocket
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
