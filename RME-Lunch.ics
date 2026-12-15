@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261207-rme-lunch@linq
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:French Toast Sticks| Hamburger on a Bun| Uncrustables Strawberry
-DESCRIPTION:Side: Egg Omelet w/ Cheese\, String Cheese\nVegetable: Potato S
- miles\, Bagged Baby Carrots\nFruit: Cinnamon Applesauce\, Banana\, Pears S
- liced\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese A
- merican Sliced\, Fry Sauce\, Ketchup Packet\, Syrup\, Mustard Packet\, Let
- tuce\, Shredded\, Pickle Dill Chips\, Ranch Cups\nOther: Bun Hamburger GF
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261208-rme-lunch@linq
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
@@ -82,10 +69,11 @@ DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Orange Chicken| Hot Dog on a Bun| Uncrustable Raspberry
-DESCRIPTION:Side: Rice\, Muffin Choc Chip WG IW\nVegetable: Steamed Broccol
- i\, Side Salad\nFruit: Banana\, Mandarin Oranges\nMilk: 1% White Milk\, Fa
- t Free Chocolate Milk\nCondiments: Ketchup Packet\, Mustard Packet\, Ranch
-  Cups\, Mayo\nOther: Chicken Nuggets GF
+DESCRIPTION:Side: Rice\, Muffin Choc Chip WG IW\, Doritos Nacho Cheese Chip
+ s\nVegetable: Steamed Broccoli\, Side Salad\, Bagged Baby Carrots\nFruit: 
+ Mandarin Oranges\, Applesauce Mango peach\, Apples Sliced Bags\nMilk: 1% W
+ hite Milk\, Fat Free Chocolate Milk\nCondiments: Ketchup Packet\, Mustard 
+ Packet\, Mayo\nOther: Chicken Nuggets GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -203,9 +191,10 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Sweet & Sour Chicken Recipe| Hamburger on a Bun| Grape Uncrustables
 DESCRIPTION:Side: Rice\, Cherry Yogurt\, Chocolate Scooby Grahams\nVegetabl
- e: Side Salad\, Steamed Broccoli\nFruit: Fresh Fruit Assortment\, Canned F
- ruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Ch
- eddar Slice\, Hamburger Condiments\, Ranch Cups
+ e: Side Salad\, Steamed Broccoli\nFruit: Plum\, Mandarin Oranges\nMilk: 1%
+  White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\, 
+ Ranch Cups\, Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, Mus
+ tard Packet\, Mayo\, Fry Sauce\nOther: Bun Hamburger GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -257,6 +246,18 @@ DESCRIPTION:Side: String Cheese\, Munch Mix\nVegetable: Marinara Sauce\, Ba
  ked Beans\, Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk
  : 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Mustard Packet\, Ke
  tchup Packet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-rme-lunch@linq
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Teriyaki Chicken Recipe| Hamburger on a Bun| Grape Uncrustables
+DESCRIPTION:Side: Rice\, Pot Stickers\, Popcorn Sweet & Salty\nVegetable: B
+ agged Baby Carrots\, Steamed Broccoli\nFruit: Fresh Fruit Assortment\, Can
+ ned Fruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Hamb
+ urger Condiments\, Teriyaki Sauce Minh
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
