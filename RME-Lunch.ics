@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261210-rme-lunch@linq
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Alpine Chicken Bowl (Elementary)| Ham and Cheese Melt| Uncrustables
-  Strawberry| Uncrustable Raspberry
-DESCRIPTION:Side: Homemade Roll\, String Cheese\nVegetable: Corn\, Fresh Ve
- getable Bags  (cel/tom/car)\, Side Salad\nFruit: Apples Sliced Bags\, Pine
- apple Tidbits\, Diced Peaches\nMilk: 1% White Milk\, Fat Free Chocolate Mi
- lk\nCondiments: Jelly Packets\, Fry Sauce\, Ranch Cups\, Shredded Cheddar 
- Cheese\nFruit Juice: Juice Fruit Punch IW\nOther: GF Ham & Cheese Sandwich
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261211-rme-lunch@linq
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -83,10 +69,11 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Chicken Noodle Soup (Elementary)| Hamburger on a Bun| Uncrustable R
  aspberry
 DESCRIPTION:Side: Garlic Breadstick\nVegetable: Green Beans\, Bagged Baby C
- arrots\nFruit: Pineapple Tidbits\, Apples Sliced Bags\nMilk: 1% White Milk
- \, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\, Ranch Cups\
- , Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, Mustard Packet
- \, Mayo\nOther: Bun Hamburger GF
+ arrots\nFruit: Pineapple Tidbits\, Apple\, Peaches Sliced\, Banana\nMilk: 
+ 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\
+ , Ranch Cups\, Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, M
+ ustard Packet\, Mayo\nDessert: Churro Bites\nFruit Juice: Blue Raspberry A
+ pplesauce\nOther: Bun Hamburger GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -257,6 +244,19 @@ DESCRIPTION:Side: Doritos Cool Ranch Chips\, Baked Scoops Chips\, String Ch
  eese\nVegetable: Fresh Veggie Bag (Cuc/Tom/Car)\, Green Beans\nFruit: Fres
  h Fruit Assortment\, Canned Fruit\nMilk: 1% White Milk\, Fat Free Chocolat
  e Milk\nCondiments: Sour Cream Packets\, Shredded Cheddar Cheese
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-rme-lunch@linq
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Big Daddy's Cheese Pizza| Big Daddy's Pepperoni Pizza| Chicken Snac
+ k Wrap| Grape Uncrustables
+DESCRIPTION:Side: String Cheese\, Bug Bites Grahams Crackers\nVegetable: Ba
+ gged Baby Carrots\, Baked Beans\nFruit: Fresh Fruit Assortment\, Canned Fr
+ uit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups
+ \, Sauce BBQ Cup\, Lettuce\, Shredded
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
