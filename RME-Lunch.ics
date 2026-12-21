@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261211-rme-lunch@linq
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Cheese Pizza Dippers| Pepperoni Pizza Dippers| Mini Corndogs| Uncru
- stables Strawberry
-DESCRIPTION:Side: Raspberry Yogurt\, Cherry Yogurt\nVegetable: Steamed Peas
- \, Marinara Sauce\, Bagged Baby Carrots\, Side Salad\, Fresh Veggie Bag (C
- uc/Tom/Car)\nFruit: Mandarin Oranges\, Grapes\, Apples Sliced Bags\nMilk: 
- 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Ketchup 
- Packet\, Mustard Packet\, Fry Sauce\nDessert: Scooby Snacks\nOther: GF Piz
- za Pocket
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261214-rme-lunch@linq
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -81,12 +66,13 @@ UID:20261218-rme-lunch@linq
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Deli Sandwich (Ham & Turkey)| Uncrustables Strawberry| Uncrustable 
- Raspberry| GF Deli Sandwich (Ham & Turkey)
+SUMMARY:Deli Sandwich (Ham & Turkey)| Uncrustable Raspberry| GF Deli Sandwi
+ ch (Ham & Turkey)
 DESCRIPTION:Side: String Cheese\, Chex Mix Simply Cheddar\nVegetable: Bagge
- d Baby Carrots\nFruit: Apple Crunchables\nMilk: 1% White Milk\, Fat Free C
- hocolate Milk\nCondiments: Mayo\, Mustard Packet\nFruit Juice: Froot Jooce
-  Cups Strawberry
+ d Baby Carrots\, Corn\nFruit: Apple Crunchables\, Pineapple Tidbits\nMilk:
+  1% White Milk\, Fat Free Chocolate Milk\nCondiments: Mayo\, Mustard Packe
+ t\, Ranch Cups\nFruit Juice: Froot Jooce Cups Strawberry\, Froot Jooce Cup
+ s Mango\, Juice Fruit Punch IW
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -149,12 +135,13 @@ UID:20270111-rme-lunch@linq
 DTSTAMP:20270111T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Sweet & Sour Chicken Recipe| Hamburger on a Bun| Grape Uncrustables
+SUMMARY:Sweet & Sour Chicken Recipe| Hamburger on a Bun| Uncrustable Raspbe
+ rry
 DESCRIPTION:Side: Rice\, Cherry Yogurt\, Chocolate Scooby Grahams\nVegetabl
- e: Side Salad\, Steamed Broccoli\nFruit: Plum\, Mandarin Oranges\nMilk: 1%
-  White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\, 
- Ranch Cups\, Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, Mus
- tard Packet\, Mayo\, Fry Sauce\nOther: Bun Hamburger GF
+ e: Side Salad\, Steamed Broccoli\nFruit: Mandarin Oranges\, Banana\nMilk: 
+ 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\
+ , Ranch Cups\, Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, M
+ ustard Packet\, Mayo\, Fry Sauce\nOther: Bun Hamburger GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -162,11 +149,11 @@ UID:20270112-rme-lunch@linq
 DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Sloppy Joe on a Bun| Mini Corndogs| Grape Uncrustables
+SUMMARY:Sloppy Joe on a Bun| Mini Corndogs| Uncrustable Raspberry
 DESCRIPTION:Side: Muffin Choc Chip WG IW\nVegetable: Corn\, Bagged Baby Car
  rots\nFruit: Applesauce Mango peach\, Fresh Pears\nMilk: 1% White Milk\, F
  at Free Chocolate Milk\nCondiments: Ranch Cups\, Ketchup Packet\, Mustard 
- Packet\, Honey Mustard\nOther: GF Pizza Pocket
+ Packet\, Fry Sauce\nOther: GF Pizza Pocket
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -175,7 +162,7 @@ DTSTAMP:20270113T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Spaghetti Meat Sauce| Chicken Sandwich Gold Creek| Spicy Chicken Sa
- ndwich Gold Creek| Grape Uncrustables
+ ndwich Gold Creek| Uncrustable Raspberry
 DESCRIPTION:Side: Penne Pasta\, String Cheese\, Garlic Breadstick\nVegetabl
  e: Steamed Peas\, Side Salad\nFruit: Apples Sliced Bags\nMilk: 1% White Mi
  lk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Lettuce\, Shredded\
@@ -188,14 +175,14 @@ UID:20270114-rme-lunch@linq
 DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Chicken Drumstick Gold Creek| Deli Sandwich (Ham & Turkey)| Grape U
- ncrustables
+SUMMARY:Chicken Drumstick Gold Creek| Deli Sandwich (Ham & Turkey)| Uncrust
+ able Raspberry| GF Deli Sandwich (Ham & Turkey)
 DESCRIPTION:Side: LS GF Chicken Gravy Mix\, Homemade Roll\, String Cheese\n
- Vegetable: Mashed Potatoes\, Colorful Carrots\, Vegetable Bag (Broc/Cuc/Ce
- l)\nFruit: Clementines\, Peaches Sliced\nMilk: 1% White Milk\, Fat Free Ch
- ocolate Milk\, Strawberry Milk Fat Free\nCondiments: Jelly Packets\, Ranch
-  Cups\, Sauce BBQ Cup\, Ketchup Packet\, Mustard Packet\, Lettuce\, Shredd
- ed\, Pickle Dill Chips
+ Vegetable: Mashed Potatoes\, Colorful Carrots\, Fresh Veggie Bag (Cuc/Tom/
+ Car)\nFruit: Peaches Sliced\, Oranges\nMilk: 1% White Milk\, Fat Free Choc
+ olate Milk\, Strawberry Milk Fat Free\nCondiments: Jelly Packets\, Ranch C
+ ups\, Sauce BBQ Cup\, Ketchup Packet\, Mustard Packet\, Lettuce\, Shredded
+ \, Pickle Dill Chips
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -203,11 +190,12 @@ UID:20270115-rme-lunch@linq
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Mini Calzones| Hot Dog on a Bun| Grape Uncrustables
+SUMMARY:Mini Calzones| Hot Dog on a Bun| Uncrustable Raspberry
 DESCRIPTION:Side: String Cheese\, Munch Mix\nVegetable: Marinara Sauce\, Ba
- ked Beans\, Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk
- : 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Mustard Packet\, Ke
- tchup Packet
+ ked Beans\, Fresh Veggie Bag (Cuc/Tom/Car)\nFruit: Apples Sliced Bags\, Pi
+ neapple Tidbits\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments
+ : Mustard Packet\, Ketchup Packet\, Mayo\, Ranch Cups\nOther: Bun Hot Dog 
+ GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -215,11 +203,13 @@ UID:20270119-rme-lunch@linq
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Teriyaki Chicken Recipe| Hamburger on a Bun| Grape Uncrustables
+SUMMARY:Teriyaki Chicken Recipe| Hamburger on a Bun| Uncrustables Strawberr
+ y
 DESCRIPTION:Side: Rice\, Pot Stickers\, Popcorn Sweet & Salty\nVegetable: B
- agged Baby Carrots\, Steamed Broccoli\nFruit: Fresh Fruit Assortment\, Can
- ned Fruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Hamb
- urger Condiments\, Teriyaki Sauce Minh
+ agged Baby Carrots\, Steamed Broccoli\nFruit: Banana\, Peaches Sliced\nMil
+ k: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Teriyaki Sauce Min
+ h\, Mayo\, Mustard Packet\, Ketchup Packet\, Ranch Cups\, Fry Sauce\nOther
+ : Bun Hamburger GF
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -257,6 +247,18 @@ DESCRIPTION:Side: String Cheese\, Bug Bites Grahams Crackers\nVegetable: Ba
  gged Baby Carrots\, Baked Beans\nFruit: Fresh Fruit Assortment\, Canned Fr
  uit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups
  \, Sauce BBQ Cup\, Lettuce\, Shredded
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-rme-lunch@linq
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:French Toast Sticks| Hamburger on a Bun| Uncrustables Strawberry
+DESCRIPTION:Side: Egg Omelet w/ Cheese\, String Cheese\nVegetable: Potato S
+ miles\, Bagged Baby Carrots\nFruit: Fresh Fruit Assortment\, Canned Fruit\
+ nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese America
+ n Sliced\, Fry Sauce\, Ketchup Packet\, Syrup
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
