@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261214-rme-lunch@linq
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Orange Chicken| Hot Dog on a Bun| Uncrustable Raspberry
-DESCRIPTION:Side: Rice\, Muffin Choc Chip WG IW\, Doritos Nacho Cheese Chip
- s\nVegetable: Steamed Broccoli\, Side Salad\, Bagged Baby Carrots\nFruit: 
- Mandarin Oranges\, Applesauce Mango peach\, Apples Sliced Bags\nMilk: 1% W
- hite Milk\, Fat Free Chocolate Milk\nCondiments: Ketchup Packet\, Mustard 
- Packet\, Mayo\nOther: Chicken Nuggets GF
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261215-rme-lunch@linq
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -259,6 +246,18 @@ DESCRIPTION:Side: Egg Omelet w/ Cheese\, String Cheese\nVegetable: Potato S
  miles\, Bagged Baby Carrots\nFruit: Fresh Fruit Assortment\, Canned Fruit\
  nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese America
  n Sliced\, Fry Sauce\, Ketchup Packet\, Syrup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-rme-lunch@linq
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Beef Soft Tacos| Hot Dog on a Bun| Uncrustables Strawberry
+DESCRIPTION:Side: Goldfish Crackers\, String Cheese\nVegetable: Refried Bea
+ ns\, Side Salad\nFruit: Fresh Fruit Assortment\nMilk: 1% White Milk\, Fat 
+ Free Chocolate Milk\nCondiments: Shredded Cheddar Cheese\, Salsa Mild\, So
+ ur Cream Packets\nFruit Juice: Froot Jooce Cup Variety
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
