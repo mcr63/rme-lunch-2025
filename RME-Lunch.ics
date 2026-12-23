@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261215-rme-lunch@linq
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Nachos (Chips & Cheese)| Chicken Sandwich Gold Creek| Spicy Chicken
-  Sandwich Gold Creek| Uncrustable Raspberry
-DESCRIPTION:Side: Taco Meat\, Yogurt Straw/Banana\, Cherry Yogurt\, Muffin 
- Choc Chip WG IW\nVegetable: Refried Beans\, Corn\, Bagged Baby Carrots\, S
- ide Salad\nFruit: Oranges\, Pineapple Tidbits\, Apple Crunchables\, Apples
- auce Mango peach\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiment
- s: Sour Cream Packets\, Salsa Mild\, Lettuce\, Shredded\, Pickle Dill Chip
- s\, Ketchup Packet\, Mustard Packet\, Mayo\, Ranch Cups
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261216-rme-lunch@linq
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -258,6 +243,19 @@ DESCRIPTION:Side: Goldfish Crackers\, String Cheese\nVegetable: Refried Bea
  ns\, Side Salad\nFruit: Fresh Fruit Assortment\nMilk: 1% White Milk\, Fat 
  Free Chocolate Milk\nCondiments: Shredded Cheddar Cheese\, Salsa Mild\, So
  ur Cream Packets\nFruit Juice: Froot Jooce Cup Variety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-rme-lunch@linq
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Mini Calzones| Crispy Chicken Sandwich| Uncrustables Strawberry| Sp
+ icy Chicken Sandwich Gold Creek
+DESCRIPTION:Side: Original Sunchips\nVegetable: Marinara Sauce\, Colorful C
+ arrots\, Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: F
+ at Free Chocolate Milk\, 1% White Milk\nCondiments: Chicken Sandwich Condi
+ ments
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
