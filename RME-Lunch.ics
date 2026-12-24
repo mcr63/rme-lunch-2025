@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261216-rme-lunch@linq
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Mozzarella Breadsticks| Mini Corndogs| Uncrustable Raspberry
-DESCRIPTION:Side: String Cheese\nVegetable: Potato Wedges\, Marinara Sauce\
- , Fresh Vegetable Bags  (cel/tom/car)\nFruit: Peaches Sliced\, Apple\, Ban
- ana\, Cinnamon Applesauce\nMilk: 1% White Milk\, Fat Free Chocolate Milk\n
- Condiments: Ranch Cups\, Fry Sauce\, Ketchup Packet\, Mustard Packet\nDess
- ert: Chocolate Chip Cookies\nOther: GF Pizza Pocket\, Cookie Choc Chip GF
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261217-rme-lunch@linq
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
@@ -256,6 +243,19 @@ DESCRIPTION:Side: Original Sunchips\nVegetable: Marinara Sauce\, Colorful C
  arrots\, Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: F
  at Free Chocolate Milk\, 1% White Milk\nCondiments: Chicken Sandwich Condi
  ments
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-rme-lunch@linq
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Alpine Chicken Bowl (Elementary)| Ham and Cheese Melt| Uncrustables
+  Strawberry
+DESCRIPTION:Side: Homemade Roll\, String Cheese\nVegetable: Corn\, Fresh Ve
+ getable Bags  (cel/tom/car)\nFruit: Fresh Fruit Assortment\nMilk: 1% White
+  Milk\, Fat Free Chocolate Milk\nCondiments: Jelly Packets\nFruit Juice: A
+ pple Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
