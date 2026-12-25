@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rocky Mountain Lunch (RME)
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:20261217-rme-lunch@linq
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Chicken Noodle Soup (Elementary)| Hamburger on a Bun| Uncrustable R
- aspberry
-DESCRIPTION:Side: Garlic Breadstick\nVegetable: Green Beans\, Bagged Baby C
- arrots\nFruit: Pineapple Tidbits\, Apple\, Peaches Sliced\, Banana\nMilk: 
- 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\
- , Ranch Cups\, Lettuce\, Shredded\, Pickle Dill Chips\, Ketchup Packet\, M
- ustard Packet\, Mayo\nDessert: Churro Bites\nFruit Juice: Blue Raspberry A
- pplesauce\nOther: Bun Hamburger GF
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261218-rme-lunch@linq
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -256,6 +241,19 @@ DESCRIPTION:Side: Homemade Roll\, String Cheese\nVegetable: Corn\, Fresh Ve
  getable Bags  (cel/tom/car)\nFruit: Fresh Fruit Assortment\nMilk: 1% White
   Milk\, Fat Free Chocolate Milk\nCondiments: Jelly Packets\nFruit Juice: A
  pple Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-rme-lunch@linq
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cheese Pizza Dippers| Pepperoni Pizza Dippers| Mini Corndogs| Uncru
+ stables Strawberry
+DESCRIPTION:Side: Raspberry Yogurt\nVegetable: Fresh Vegetable Bags  (cel/t
+ om/car)\, Steamed Peas\, Marinara Sauce\nFruit: Fresh Fruit Assortment\, C
+ anned Fruit\nMilk: 1% White Milk\, Fat Free Chocolate Milk\nCondiments: Ra
+ nch Cups\nDessert: Scooby Snacks
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
