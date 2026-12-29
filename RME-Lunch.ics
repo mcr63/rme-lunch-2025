@@ -254,4 +254,16 @@ DESCRIPTION:Side: Rice\, Muffin Choc Chip WG IW\nVegetable: Steamed Broccol
  ustard Packet\, Ranch Cups
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20270202-rme-lunch@linq
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Nachos (Chips & Cheese)| Chicken Sandwich Gold Creek| Spicy Chicken
+  Sandwich Gold Creek| Grape Uncrustables
+DESCRIPTION:Side: Taco Meat\, Cherry Yogurt\nVegetable: Refried Beans\, Cor
+ n\nFruit: Fresh Fruit Assortment\, Strawberry Applesauce\nMilk: 1% White M
+ ilk\, Fat Free Chocolate Milk\nCondiments: Sour Cream Packets\, Salsa Mild
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
