@@ -266,4 +266,16 @@ DESCRIPTION:Side: Taco Meat\, Cherry Yogurt\nVegetable: Refried Beans\, Cor
  ilk\, Fat Free Chocolate Milk\nCondiments: Sour Cream Packets\, Salsa Mild
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20270203-rme-lunch@linq
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Mozzarella Breadsticks| Mini Corndogs| Grape Uncrustables
+DESCRIPTION:Side: String Cheese\nVegetable: Potato Wedges\, Marinara Sauce\
+ , Side Salad\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: 1% White
+  Milk\, Fat Free Chocolate Milk\nCondiments: Ranch Cups\, Fry Sauce\, Ketc
+ hup Packet
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
