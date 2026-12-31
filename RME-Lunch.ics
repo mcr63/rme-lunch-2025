@@ -278,4 +278,17 @@ DESCRIPTION:Side: String Cheese\nVegetable: Potato Wedges\, Marinara Sauce\
  hup Packet
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20270204-rme-lunch@linq
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Chicken Noodle Soup (Elementary)| Hamburger on a Bun| Grape Uncrust
+ ables
+DESCRIPTION:Side: Garlic Breadstick\nVegetable: Green Beans\, Bagged Baby C
+ arrots\nFruit: Fresh Fruit Assortment\, Canned Fruit\nMilk: 1% White Milk\
+ , Fat Free Chocolate Milk\nCondiments: Cheese Cheddar Slice\, Hamburger Co
+ ndiments\, Ranch Cups\nDessert: Chocolate Chip Cookies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
