@@ -291,4 +291,17 @@ DESCRIPTION:Side: Garlic Breadstick\nVegetable: Green Beans\, Bagged Baby C
  ndiments\, Ranch Cups\nDessert: Chocolate Chip Cookies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20270205-rme-lunch@linq
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Big Daddy's Cheese Pizza| Big Daddy's Pepperoni Pizza| Deli Sandwic
+ h (Ham & Turkey)| Grape Uncrustables
+DESCRIPTION:Side: String Cheese\, Chex Mix Simply Cheddar\nVegetable: Fresh
+  Vegetable Bags  (cel/tom/car)\, Steamed Peas\nFruit: Fresh Fruit Assortme
+ nt\, Apple Crunchables\nMilk: 1% White Milk\, Fat Free Chocolate Milk\, St
+ rawberry Milk Fat Free
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
